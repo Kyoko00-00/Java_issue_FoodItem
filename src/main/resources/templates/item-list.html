@@ -1,0 +1,20 @@
+<table border="1">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>食材名</th>
+        <th>個数</th>
+        <th>値段</th>
+        <th>賞味期限</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="row : ${items}">
+        <td th:text="${row.id}"></td>
+        <td th:text="${row.name}"></td>
+        <td th:text="${row.quantity}"></td>
+        <td th:text="${row.price}"></td>
+        <td th:text="${row.expiryDate}"></td>
+    </tr>
+    </tbody>
+</table>
